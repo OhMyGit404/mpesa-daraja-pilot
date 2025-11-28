@@ -6,6 +6,8 @@
 
 A comprehensive React-based simulator and backend code generator for Safaricom's M-Pesa Daraja STK Push API. 
 
+[**🚀 Live Demo / Trial**](https://daraja-pilot-700740013388.us-west1.run.app)
+
 ## 🚀 Features
 
 - **Real-time STK Push Simulation**: Visualize the flow of an M-Pesa transaction without setting up a backend.
