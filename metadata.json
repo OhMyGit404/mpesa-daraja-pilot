@@ -1,0 +1,5 @@
+{
+  "name": "Daraja Pilot",
+  "description": "A comprehensive React-based simulator and backend code generator for Safaricom's MPesa Daraja STK Push API, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
